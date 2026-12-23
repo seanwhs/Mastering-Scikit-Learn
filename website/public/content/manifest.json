@@ -1,0 +1,305 @@
+{
+  "generatedAt": "2026-12-23T09:22:05.747Z",
+  "books": [
+    {
+      "id": "main-book",
+      "title": "Mastering Scikit-Learn",
+      "subtitle": "From First Principles to Production - A Complete Engineering Guide (Draft Edition)",
+      "kind": "book",
+      "pdf": "content/books/main-book.pdf",
+      "cover": "content/assets/fig-layers.png",
+      "chapters": [
+        {
+          "id": "ch-00-preface",
+          "title": "Preface - Why This Book Exists",
+          "file": "ch-00-preface.md"
+        },
+        {
+          "id": "ch-01",
+          "title": "Chapter 1 - The Architecture of Machine Learning Systems",
+          "file": "ch-01.md"
+        },
+        {
+          "id": "ch-02",
+          "title": "Chapter 2 - Environment, Configuration and the Synthetic Dataset",
+          "file": "ch-02.md"
+        },
+        {
+          "id": "ch-03",
+          "title": "Chapter 3 - The Leak-Free Preprocessing Pipeline",
+          "file": "ch-03.md"
+        },
+        {
+          "id": "ch-04",
+          "title": "Chapter 4 - Supervised Learning I: Classification",
+          "file": "ch-04.md"
+        },
+        {
+          "id": "ch-05",
+          "title": "Chapter 5 - Supervised Learning II: Regression",
+          "file": "ch-05.md"
+        },
+        {
+          "id": "ch-06",
+          "title": "Chapter 6 - Evaluation, Cross-Validation and Hyperparameter Tuning",
+          "file": "ch-06.md"
+        },
+        {
+          "id": "ch-07",
+          "title": "Chapter 7 - Ensembles and Gradient Boosting",
+          "file": "ch-07.md"
+        },
+        {
+          "id": "ch-08",
+          "title": "Chapter 8 - Unsupervised Learning and Dimensionality Reduction",
+          "file": "ch-08.md"
+        },
+        {
+          "id": "ch-09",
+          "title": "Chapter 9 - From Notebook to Production: Persistence, APIs and Monitoring",
+          "file": "ch-09.md"
+        },
+        {
+          "id": "ch-10",
+          "title": "Chapter 10 - Best Practices, Pitfalls and the Road Ahead",
+          "file": "ch-10.md"
+        },
+        {
+          "id": "appendix-a",
+          "title": "Appendix A - Full Project Layout",
+          "file": "appendix-a.md"
+        },
+        {
+          "id": "appendix-b",
+          "title": "Appendix B - Data Dictionary and Sample Rows",
+          "file": "appendix-b.md"
+        },
+        {
+          "id": "appendix-c",
+          "title": "Appendix C - Troubleshooting Guide",
+          "file": "appendix-c.md"
+        },
+        {
+          "id": "appendix-d",
+          "title": "Appendix D - Glossary",
+          "file": "appendix-d.md"
+        }
+      ]
+    },
+    {
+      "id": "companion-workbook",
+      "title": "Mastering Scikit-Learn - Companion Workbook",
+      "subtitle": "Labs, Worksheets, Debugging Challenges and Complete Answer Keys (Draft Edition)",
+      "kind": "workbook",
+      "pdf": "content/books/companion-workbook.pdf",
+      "cover": "content/assets/fig-cv.png",
+      "chapters": [
+        {
+          "id": "wb-00-intro",
+          "title": "How to Use This Workbook",
+          "file": "wb-00-intro.md"
+        },
+        {
+          "id": "lab-01",
+          "title": "Lab 1 - Architecture: Draw Your System",
+          "file": "lab-01.md"
+        },
+        {
+          "id": "lab-02",
+          "title": "Lab 2 - Config and Data: Build the Messy Dataset",
+          "file": "lab-02.md"
+        },
+        {
+          "id": "lab-03",
+          "title": "Lab 3 - Leak-Free Pipeline: Catch the Leak",
+          "file": "lab-03.md"
+        },
+        {
+          "id": "lab-04",
+          "title": "Lab 4 - Classification: Compare and Choose a Threshold",
+          "file": "lab-04.md"
+        },
+        {
+          "id": "lab-05",
+          "title": "Lab 5 - Regression: Price the Salary Line",
+          "file": "lab-05.md"
+        },
+        {
+          "id": "lab-06",
+          "title": "Lab 6 - Evaluation and Tuning: Search Smart",
+          "file": "lab-06.md"
+        },
+        {
+          "id": "lab-07",
+          "title": "Lab 7 - Ensembles: Build a Voting Classifier",
+          "file": "lab-07.md"
+        },
+        {
+          "id": "lab-08",
+          "title": "Lab 8 - Unsupervised: Cluster, Reduce, Flag",
+          "file": "lab-08.md"
+        },
+        {
+          "id": "lab-09",
+          "title": "Lab 9 - Production: Sidecar, Service and Drift",
+          "file": "lab-09.md"
+        },
+        {
+          "id": "lab-10",
+          "title": "Lab 10 - Capstone: Your Second Model",
+          "file": "lab-10.md"
+        },
+        {
+          "id": "answer-key",
+          "title": "Answer Key - Worked Solutions",
+          "file": "answer-key.md"
+        },
+        {
+          "id": "final-checklist",
+          "title": "Final Checklist - Production Readiness",
+          "file": "final-checklist.md"
+        }
+      ]
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "part-00-introduction",
+      "part": 0,
+      "title": "Introduction: Product, Architecture and the Road Ahead",
+      "file": "part-00-introduction.md"
+    },
+    {
+      "id": "part-01-environment-and-project-skeleton",
+      "part": 1,
+      "title": "Environment and Project Skeleton",
+      "file": "part-01-environment-and-project-skeleton.md"
+    },
+    {
+      "id": "part-02-generating-the-dataset",
+      "part": 2,
+      "title": "Generating the Dataset",
+      "file": "part-02-generating-the-dataset.md"
+    },
+    {
+      "id": "part-03-leak-free-preprocessing-pipeline",
+      "part": 3,
+      "title": "The Leak-Free Preprocessing Pipeline",
+      "file": "part-03-leak-free-preprocessing-pipeline.md"
+    },
+    {
+      "id": "part-04-classification-models-and-metrics",
+      "part": 4,
+      "title": "Classification Models and Metrics",
+      "file": "part-04-classification-models-and-metrics.md"
+    },
+    {
+      "id": "part-05-regression-and-residuals",
+      "part": 5,
+      "title": "Regression and Residuals",
+      "file": "part-05-regression-and-residuals.md"
+    },
+    {
+      "id": "part-06-cross-validation-and-tuning",
+      "part": 6,
+      "title": "Cross-Validation and Tuning",
+      "file": "part-06-cross-validation-and-tuning.md"
+    },
+    {
+      "id": "part-07-ensembles-and-boosting",
+      "part": 7,
+      "title": "Ensembles and Boosting",
+      "file": "part-07-ensembles-and-boosting.md"
+    },
+    {
+      "id": "part-08-clustering-pca-anomaly-detection",
+      "part": 8,
+      "title": "Clustering, PCA and Anomaly Detection",
+      "file": "part-08-clustering-pca-anomaly-detection.md"
+    },
+    {
+      "id": "part-09-persistence-serving-and-docker",
+      "part": 9,
+      "title": "Persistence, Serving and Docker",
+      "file": "part-09-persistence-serving-and-docker.md"
+    },
+    {
+      "id": "part-10-tests-logging-and-drift-monitoring",
+      "part": 10,
+      "title": "Tests, Logging and Drift Monitoring",
+      "file": "part-10-tests-logging-and-drift-monitoring.md"
+    }
+  ],
+  "media": [
+    {
+      "id": "cartoon-leak",
+      "title": "The Crystal Ball",
+      "category": "comics",
+      "file": "content/comics/cartoon-leak.png",
+      "note": "how leakage reads the exam before sitting it"
+    },
+    {
+      "id": "cartoon-gigo",
+      "title": "The Model Cafeteria",
+      "category": "comics",
+      "file": "content/comics/cartoon-gigo.png",
+      "note": "garbage in, confident nonsense out"
+    },
+    {
+      "id": "cartoon-overfit",
+      "title": "The Memoriser",
+      "category": "comics",
+      "file": "content/comics/cartoon-overfit.png",
+      "note": "perfect practice, mediocre reality"
+    },
+    {
+      "id": "cartoon-knobs",
+      "title": "The Mixing Desk",
+      "category": "comics",
+      "file": "content/comics/cartoon-knobs.png",
+      "note": "grid vs randomized search"
+    },
+    {
+      "id": "cartoon-deploy",
+      "title": "Leaving the Notebook",
+      "category": "comics",
+      "file": "content/comics/cartoon-deploy.png",
+      "note": "production traffic, drift and umbrellas"
+    },
+    {
+      "id": "video-statquest",
+      "title": "StatQuest with Josh Starmer - classical ML, explained gently",
+      "category": "videos",
+      "link": "https://www.youtube.com/@statquest/playlists",
+      "note": "Sample link - companion viewing for Chapters 4-7"
+    },
+    {
+      "id": "video-sklearn-tutorials",
+      "title": "scikit-learn Official Tutorials",
+      "category": "videos",
+      "link": "https://scikit-learn.org/stable/tutorial/index.html",
+      "note": "Sample link - the official tutorial track"
+    },
+    {
+      "id": "video-sklearn-user-guide",
+      "title": "scikit-learn User Guide - Model Selection and Evaluation",
+      "category": "videos",
+      "link": "https://scikit-learn.org/stable/model_selection.html",
+      "note": "Sample link - the deep reference for Part 06"
+    },
+    {
+      "id": "story-bangkok",
+      "title": "The Bangkok Loan Desk",
+      "category": "stories",
+      "link": "/book/main-book/ch-04",
+      "note": "Why accuracy is a vanity metric - the field story behind Chapter 4"
+    },
+    {
+      "id": "story-fraud",
+      "title": "The 98% Model That Was Worth 74%",
+      "category": "stories",
+      "link": "/book/main-book/ch-03",
+      "note": "The leakage war story behind Chapter 3"
+    }
+  ]
+}

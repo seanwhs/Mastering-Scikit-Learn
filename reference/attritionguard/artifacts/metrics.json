@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "model": "logistic_regression",
+      "cv_auc_mean": 0.787,
+      "cv_auc_std": 0.0573,
+      "val_auc": 0.7574
+    },
+    {
+      "model": "knn",
+      "cv_auc_mean": 0.7258,
+      "cv_auc_std": 0.0783,
+      "val_auc": 0.7445
+    },
+    {
+      "model": "decision_tree",
+      "cv_auc_mean": 0.6455,
+      "cv_auc_std": 0.0705,
+      "val_auc": 0.63
+    },
+    {
+      "model": "random_forest",
+      "cv_auc_mean": 0.7385,
+      "cv_auc_std": 0.0531,
+      "val_auc": 0.7869
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "cv_auc_mean": 0.7018,
+      "cv_auc_std": 0.0606,
+      "val_auc": 0.7547
+    }
+  ],
+  "winner": "random_forest",
+  "test_auc": 0.8045
+}

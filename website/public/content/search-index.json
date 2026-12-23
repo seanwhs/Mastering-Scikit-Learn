@@ -1,0 +1,264 @@
+[
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-00-preface",
+    "title": "Mastering Scikit-Learn - Preface - Why This Book Exists",
+    "snippet": "Preface Why this book exists Every week, a machine learning project dies in a notebook graveyard. The model was brilliant: 0.95 AUC, beautiful charts, an impressed manager. Then so..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-01",
+    "title": "Mastering Scikit-Learn - Chapter 1 - The Architecture of Machine Learning Systems",
+    "snippet": "Chapter 1 - The Architecture of Machine Learning Systems REAL-WORLD STORY - The scene you will recognise A regional bank in Southeast Asia wants to predict which employees will res..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-02",
+    "title": "Mastering Scikit-Learn - Chapter 2 - Environment, Configuration and the Synthetic Dataset",
+    "snippet": "Chapter 2 - Environment, Configuration and the Synthetic Dataset 2.1 Why environment discipline comes first The most common reproducibility failure is not exotic - it is \"works on..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-03",
+    "title": "Mastering Scikit-Learn - Chapter 3 - The Leak-Free Preprocessing Pipeline",
+    "snippet": "Chapter 3 - The Leak-Free Preprocessing Pipeline REAL-WORLD STORY - The 98% model that was worth 74% An e-commerce fraud team once showed me a model scoring 0.98 AUC on a benchmark..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-04",
+    "title": "Mastering Scikit-Learn - Chapter 4 - Supervised Learning I: Classification",
+    "snippet": "Chapter 4 - Supervised Learning I: Classification REAL-WORLD STORY - The Bangkok loan desk A consumer-lending team in Bangkok once asked for \"the most accurate model\" for loan defa..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-05",
+    "title": "Mastering Scikit-Learn - Chapter 5 - Supervised Learning II: Regression",
+    "snippet": "Chapter 5 - Supervised Learning II: Regression REAL-WORLD STORY - The Singapore salary benchmark A HR-tech startup wanted to benchmark salaries: given a role profile, what should t..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-06",
+    "title": "Mastering Scikit-Learn - Chapter 6 - Evaluation, Cross-Validation and Hyperparameter Tuning",
+    "snippet": "Chapter 6 - Evaluation, Cross-Validation and Hyperparameter Tuning 6.1 The problem with a single split A single 60/20/20 split gave us one validation number per model. But with 240..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-07",
+    "title": "Mastering Scikit-Learn - Chapter 7 - Ensembles and Gradient Boosting",
+    "snippet": "Chapter 7 - Ensembles and Gradient Boosting REAL-WORLD STORY - The food-delivery ETA squad A delivery platform team tried to predict late deliveries with one giant decision tree. O..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-08",
+    "title": "Mastering Scikit-Learn - Chapter 8 - Unsupervised Learning and Dimensionality Reduction",
+    "snippet": "Chapter 8 - Unsupervised Learning and Dimensionality Reduction REAL-WORLD STORY - The retail segmentation that wasn't A retail chain asked a data team to \"segment our customers\". T..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-09",
+    "title": "Mastering Scikit-Learn - Chapter 9 - From Notebook to Production: Persistence, APIs and Monitoring",
+    "snippet": "Chapter 9 - From Notebook to Production: Persistence, APIs and Monitoring REAL-WORLD STORY - The ride-hailing surge model A ride-hailing team served a pricing model from a laptop u..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "ch-10",
+    "title": "Mastering Scikit-Learn - Chapter 10 - Best Practices, Pitfalls and the Road Ahead",
+    "snippet": "Chapter 10 - Best Practices, Pitfalls and the Road Ahead 10.1 The leakage catalogue Every leak I have personally had to unwind in production systems fits in one table. Print it, pi..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "appendix-a",
+    "title": "Mastering Scikit-Learn - Appendix A - Full Project Layout",
+    "snippet": "Appendix A - Full Project Layout The complete reference implementation ships in reference/attritionguard . Every file below is runnable and tested; the tutorials rebuild each one f..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "appendix-b",
+    "title": "Mastering Scikit-Learn - Appendix B - Data Dictionary and Sample Rows",
+    "snippet": "Appendix B - Data Dictionary and Sample Rows The generated dataset: 1,200 rows, 11 columns, 19.1% attrition, seeded at 42. Summary statistics (computed from the actual file): age s..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "appendix-c",
+    "title": "Mastering Scikit-Learn - Appendix C - Troubleshooting Guide",
+    "snippet": "Appendix C - Troubleshooting Guide Symptoms, causes and fixes Symptom Likely cause Fix --- --- --- ValueError: A given column is not a column of the dataframe Feature list disagree..."
+  },
+  {
+    "type": "book",
+    "bookId": "main-book",
+    "chapterId": "appendix-d",
+    "title": "Mastering Scikit-Learn - Appendix D - Glossary",
+    "snippet": "Appendix D - Glossary Every term used in this book, defined once Term Definition --- --- Artifact The serialized fitted pipeline (joblib file) plus its metadata sidecar; the unit y..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "wb-00-intro",
+    "title": "Mastering Scikit-Learn - Companion Workbook - How to Use This Workbook",
+    "snippet": "How to Use This Workbook How to use this workbook This workbook is the doing half of the suite. Each lab pairs with one chapter of the main book, takes 45-90 minutes, and produces..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "lab-01",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Lab 1 - Architecture: Draw Your System",
+    "snippet": "Lab 1 - Architecture: Draw Your System Objectives Pick a prediction problem from your own work or imagination, and map it onto the six-layer model from Chapter 1 before writing any..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "lab-02",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Lab 2 - Config and Data: Build the Messy Dataset",
+    "snippet": "Lab 2 - Config and Data: Build the Messy Dataset Objectives Extend the deterministic generator with a new feature that plausibly affects attrition, inject missingness deliberately,..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "lab-03",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Lab 3 - Leak-Free Pipeline: Catch the Leak",
+    "snippet": "Lab 3 - Leak-Free Pipeline: Catch the Leak Objectives Find and fix three leaks planted in the starter code below. This is the debugging challenge lab - the skill it builds (spottin..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "lab-04",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Lab 4 - Classification: Compare and Choose a Threshold",
+    "snippet": "Lab 4 - Classification: Compare and Choose a Threshold Objectives Run the full training script, read its table like a hiring panel, and defend a threshold against a concrete busine..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "lab-05",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Lab 5 - Regression: Price the Salary Line",
+    "snippet": "Lab 5 - Regression: Price the Salary Line Objectives Run the regression experiment from Chapter 5, record all three metrics, and hunt for structure in the residuals - the diagnosti..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "lab-06",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Lab 6 - Evaluation and Tuning: Search Smart",
+    "snippet": "Lab 6 - Evaluation and Tuning: Search Smart Objectives Build a validation curve yourself, then design a budgeted tuning plan for the forest. Chapter 6 is the reference. Task 6.1 -..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "lab-07",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Lab 7 - Ensembles: Build a Voting Classifier",
+    "snippet": "Lab 7 - Ensembles: Build a Voting Classifier Objectives Assemble a soft-voting ensemble from three model families, measure whether the committee actually beats its members, and rea..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "lab-08",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Lab 8 - Unsupervised: Cluster, Reduce, Flag",
+    "snippet": "Lab 8 - Unsupervised: Cluster, Reduce, Flag Objectives Choose k with evidence, produce a DBSCAN watchlist, and read the PCA projection like an analyst. Chapter 8 is the reference...."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "lab-09",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Lab 9 - Production: Sidecar, Service and Drift",
+    "snippet": "Lab 9 - Production: Sidecar, Service and Drift Objectives Read the artifact sidecar like an auditor, exercise the API contract, and make a drift decision from a real PSI report. Ch..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "lab-10",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Lab 10 - Capstone: Your Second Model",
+    "snippet": "Lab 10 - Capstone: Your Second Model Objectives Run the entire honest loop on a target you choose, end to end, in one sitting. This lab is the exam that is also a template - the sa..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "answer-key",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Answer Key - Worked Solutions",
+    "snippet": "Answer Key - Worked Solutions How to use this key Solutions are complete and runnable, not hints. Where numbers appear, they come from a real run on the seeded dataset (seed 42, sc..."
+  },
+  {
+    "type": "workbook",
+    "bookId": "companion-workbook",
+    "chapterId": "final-checklist",
+    "title": "Mastering Scikit-Learn - Companion Workbook - Final Checklist - Production Readiness",
+    "snippet": "Final Checklist - Production Readiness Run this once per model, per release. Every line traces back to a chapter; every line is verifiable in under a minute. Data and contracts - [..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-00-introduction",
+    "title": "Part 00 - Introduction: Product, Architecture and the Road Ahead",
+    "snippet": "Part 00 - Introduction: Product, Architecture and the Road Ahead Status: Completed [-] Active: [Part 00 - Introduction](./part-00-introduction.md) Next: [Part 01 - Environment and..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-01-environment-and-project-skeleton",
+    "title": "Part 01 - Environment and Project Skeleton",
+    "snippet": "Part 01 - Environment and Project Skeleton Status: Completed [Part 00 - Introduction](./part-00-introduction.md) Active: [Part 01 - Environment and Project Skeleton](./part-01-envi..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-02-generating-the-dataset",
+    "title": "Part 02 - Generating the Dataset",
+    "snippet": "Part 02 - Generating the Dataset Status: Completed [Part 01 - Environment and Project Skeleton](./part-01-environment-and-project-skeleton.md) Active: [Part 02 - Generating the Dat..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-03-leak-free-preprocessing-pipeline",
+    "title": "Part 03 - The Leak-Free Preprocessing Pipeline",
+    "snippet": "Part 03 - The Leak-Free Preprocessing Pipeline Status: Completed [Part 02 - Generating the Dataset](./part-02-generating-the-dataset.md) Active: [Part 03 - The Leak-Free Preprocess..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-04-classification-models-and-metrics",
+    "title": "Part 04 - Classification Models and Metrics",
+    "snippet": "Part 04 - Classification Models and Metrics Status: Completed [Part 03 - The Leak-Free Preprocessing Pipeline](./part-03-leak-free-preprocessing-pipeline.md) Active: [Part 04 - Cla..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-05-regression-and-residuals",
+    "title": "Part 05 - Regression and Residuals",
+    "snippet": "Part 05 - Regression and Residuals Status: Completed [Part 04 - Classification Models and Metrics](./part-04-classification-models-and-metrics.md) Active: [Part 05 - Regression and..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-06-cross-validation-and-tuning",
+    "title": "Part 06 - Cross-Validation and Tuning",
+    "snippet": "Part 06 - Cross-Validation and Tuning Status: Completed [Part 05 - Regression and Residuals](./part-05-regression-and-residuals.md) Active: [Part 06 - Cross-Validation and Tuning](..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-07-ensembles-and-boosting",
+    "title": "Part 07 - Ensembles and Boosting",
+    "snippet": "Part 07 - Ensembles and Boosting Status: Completed [Part 06 - Cross-Validation and Tuning](./part-06-cross-validation-and-tuning.md) Active: [Part 07 - Ensembles and Boosting](./pa..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-08-clustering-pca-anomaly-detection",
+    "title": "Part 08 - Clustering, PCA and Anomaly Detection",
+    "snippet": "Part 08 - Clustering, PCA and Anomaly Detection Status: Completed [Part 07 - Ensembles and Boosting](./part-07-ensembles-and-boosting.md) Active: [Part 08 - Clustering, PCA and Ano..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-09-persistence-serving-and-docker",
+    "title": "Part 09 - Persistence, Serving and Docker",
+    "snippet": "Part 09 - Persistence, Serving and Docker Status: Completed [Part 08 - Clustering, PCA and Anomaly Detection](./part-08-clustering-pca-anomaly-detection.md) Active: [Part 09 - Pers..."
+  },
+  {
+    "type": "tutorial",
+    "tutorialId": "part-10-tests-logging-and-drift-monitoring",
+    "title": "Part 10 - Tests, Logging and Drift Monitoring",
+    "snippet": "Part 10 - Tests, Logging and Drift Monitoring Status: Completed [Part 09 - Persistence, Serving and Docker](./part-09-persistence-serving-and-docker.md) Active: [Part 10 - Tests, L..."
+  }
+]

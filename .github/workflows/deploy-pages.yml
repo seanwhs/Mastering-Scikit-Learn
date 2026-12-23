@@ -1,0 +1,83 @@
+name: Deploy website to GitHub Pages
+
+# Deploys the interactive learning portal (website/) to GitHub Pages.
+#
+# Works in BOTH layouts without edits:
+#   1. Monorepo:       this file at .github/workflows/, site code under website/
+#   2. Standalone:     copy ONLY website/ into a fresh repository (its
+#                      package.json / package-lock.json / src/ at the root) -
+#                      the "Resolve website directory" step auto-detects it.
+#
+# Required repo setting: Settings -> Pages -> Build and deployment ->
+#   Source: "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  # Project pages: https://<user>.github.io/<repo-name>/
+  # Vite reads VITE_BASE in vite.config.ts; the router basename tracks it.
+  VITE_BASE: /${{ github.event.repository.name }}/
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22 with npm cache
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: "**/package-lock.json"
+
+      - name: Resolve website directory (monorepo or standalone)
+        id: webdir
+        run: echo "dir=$([ -d website ] && echo website || echo .)" >> "$GITHUB_OUTPUT"
+
+      - name: Install dependencies (npm ci - deterministic)
+        run: npm ci
+        working-directory: ${{ steps.webdir.outputs.dir }}
+
+      - name: Typecheck
+        run: npm run typecheck
+        working-directory: ${{ steps.webdir.outputs.dir }}
+
+      - name: Build (injects VITE_BASE, writes dist/404.html SPA fallback)
+        run: npm run build
+        working-directory: ${{ steps.webdir.outputs.dir }}
+
+      - name: Verify SPA fallback exists
+        run: |
+          test -f dist/404.html
+          echo "404.html present - deep links will not blank-page"
+        working-directory: ${{ steps.webdir.outputs.dir }}
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ steps.webdir.outputs.dir }}/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

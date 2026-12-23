@@ -1,0 +1,200 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f8fa;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --border: #e2e8f0;
+  --primary: #0f766e;
+  --primary-foreground: #ffffff;
+  --accent: #0e7490;
+  --accent-2: #f59e0b;
+  --muted: #64748b;
+  --muted-2: #eef2f7;
+  --code-bg: #0b1220;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent2: var(--accent-2);
+  --color-muted: var(--muted);
+  --color-muted2: var(--muted-2);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---- Long-form typography (book / tutorial readers) ---- */
+.prose-book {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: #1e293b;
+  overflow-wrap: break-word;
+}
+.prose-book > p {
+  margin: 0.9rem 0;
+}
+.prose-book h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 2rem 0 0.75rem;
+  scroll-margin-top: 5.5rem;
+}
+.prose-book h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #134e4a;
+  margin: 1.5rem 0 0.6rem;
+  scroll-margin-top: 5.5rem;
+}
+.prose-book code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 0.86em;
+  background: #e6f2f1;
+  color: #0f766e;
+  border-radius: 0.3rem;
+  padding: 0.1rem 0.35rem;
+}
+.prose-book pre {
+  margin: 1.1rem 0;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  border: 1px solid #1e3a5f;
+}
+.prose-book pre code {
+  display: block;
+  background: var(--code-bg);
+  color: #dbe7f5;
+  padding: 1rem 1.1rem;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  border-radius: 0.75rem;
+}
+.prose-book blockquote {
+  margin: 1.2rem 0;
+  padding: 0.9rem 1.1rem;
+  border-left: 4px solid var(--primary);
+  background: #effcf9;
+  border-radius: 0 0.6rem 0.6rem 0;
+  color: #134e4a;
+}
+.prose-book blockquote p {
+  margin: 0.3rem 0;
+}
+.prose-book table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2rem 0;
+  font-size: 0.92rem;
+}
+.prose-book th {
+  background: var(--primary);
+  color: #ffffff;
+  text-align: left;
+  padding: 0.5rem 0.7rem;
+  font-weight: 600;
+}
+.prose-book td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.5rem 0.7rem;
+  vertical-align: top;
+}
+.prose-book tr:nth-child(even) td {
+  background: #f5f8f7;
+}
+.prose-book img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  margin: 1.2rem auto;
+  display: block;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+.prose-book ul,
+.prose-book ol {
+  margin: 0.8rem 0 0.8rem 1.4rem;
+}
+.prose-book ul {
+  list-style: disc;
+}
+.prose-book ol {
+  list-style: decimal;
+}
+.prose-book li {
+  margin: 0.35rem 0;
+}
+.prose-book a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prose-book hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.8rem 0;
+}
+
+/* wrap wide tables on small screens */
+.table-scroll {
+  overflow-x: auto;
+}
+
+/* highlight.js token colors on dark code background */
+.hljs-keyword,
+.hljs-selector-tag {
+  color: #7dd3fc;
+}
+.hljs-string,
+.hljs-regexp {
+  color: #86efac;
+}
+.hljs-number,
+.hljs-literal {
+  color: #fbbf24;
+}
+.hljs-comment,
+.hljs-quote {
+  color: #64748b;
+  font-style: italic;
+}
+.hljs-title,
+.hljs-name,
+.hljs-function .hljs-title,
+.hljs-built_in {
+  color: #f0abfc;
+}
+.hljs-attr,
+.hljs-attribute {
+  color: #93c5fd;
+}
+.hljs-meta,
+.hljs-symbol {
+  color: #fda4af;
+}
+
+/* subtle grid backdrop for hero sections */
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(15, 118, 110, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 118, 110, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
